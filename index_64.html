@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avanton Group</title>
+<meta name="description" content="Avanton Group helps founders, couples and families move forward with a clear, written plan for faith, fitness, finance, family and fun. Fort Worth, Texas. English y español.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:image" content="https://www.avantongroup.com/avanton-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,800&display=swap" rel="stylesheet">
+<style>
+/* VOICE warm and personal, like sitting down with a mentor over coffee
+   IDEA a strategy board: talk, strategize, plan, then check steps off and watch progress grow
+   PICTURE a live strategy checklist for the five areas with progress bars you can tick
+   COLOUR white ground, deep wine #6b1d3a dominant bands, peach #ffd8c4 support, marigold #f0a202 accent
+   TYPE DM Serif Display + Nunito Sans
+   LAYOUT laptop: title across the top, strategy board full width beneath; phone: title, board, button */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a0f14);--ink:light-dark(#2a1a20,#f6ece8);--soft:light-dark(#6a5560,#c9b5bc);--wine:light-dark(#6b1d3a,#8a2a4c);--wine-ink:#fff4ef;--peach:light-dark(#ffd8c4,#3a2229);--gold:#f0a202;--line:light-dark(#ecdcd4,#3d2a31);--card:light-dark(#fff6f1,#24161c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,44px)}h3{font-size:24px}
+a{color:inherit}p{margin:0}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;background:var(--gold);color:#2a1a20;font-weight:800;text-decoration:none;border:0;font-size:16px;cursor:pointer;font-family:inherit}
+.btn:hover{filter:brightness(1.06)}.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;padding:12px max(5vw,16px)}
+.mark{display:flex;align-items:center;gap:10px;text-decoration:none}
+.mark b{font:400 24px/1 "DM Serif Display",Georgia,serif}
+.mark span{font-weight:600;color:var(--soft)}
+.links{display:flex;flex-wrap:wrap;align-items:center;gap:4px 20px;font-weight:600;font-size:15px}
+.links a{text-decoration:none;padding:6px 0}.links a:hover{color:var(--wine)}
+.lang{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:700 15px "Nunito Sans",sans-serif;cursor:pointer}
+.lang:hover{border-color:var(--wine)}
+</style>
+<header class="nav"><div class="wrap">
+  <a class="mark" href="#top" aria-label="Avanton Group">
+    <img src="logo-128.png" alt="" width="48" height="48" style="display:block;filter:drop-shadow(0 2px 4px rgba(42,26,32,.3))">
+    <b>Avanton</b><span>Group</span>
+  </a>
+  <nav class="links" aria-label="Main">
+    <a href="#help" data-k="n1">The Freedom Journey</a><a href="#plan" data-k="n2">How it works</a><a href="#study" data-k="n3">Bible study</a><a href="#about" data-k="n4">About Susy</a><a href="#contact" data-k="n5">Contact</a>
+    <button class="lang" id="lang" type="button" lang="es">Español</button>
+  </nav>
+</div></header>
+
+<style>
+.hero{padding-bottom:0}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.hero h1{font-size:clamp(40px,6vw,68px)}
+.hero p{font-size:19px;color:var(--soft);max-width:34em}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:22px}
+.hero .acts a.plain{font-weight:700;text-decoration-color:var(--gold);text-underline-offset:4px}
+.board{margin-top:clamp(28px,4vw,48px);background:var(--wine);color:var(--wine-ink);border-radius:28px;padding:clamp(22px,3.5vw,44px);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:28px clamp(24px,4vw,56px);position:relative;overflow:hidden;align-items:center}
+.board::before{content:"";position:absolute;right:-120px;top:-120px;width:340px;height:340px;border-radius:50%;background:#f0a202;opacity:.16}
+.hero .board .say{color:var(--wine-ink);max-width:none;font:400 clamp(30px,4vw,46px)/1.1 "DM Serif Display",Georgia,serif;position:relative}
+.board .say span{display:block}
+.board .say span:nth-child(2){color:#f0a202}
+.total{margin-top:28px;display:flex;align-items:center;gap:18px;position:relative}
+.ring{width:110px;height:110px;flex:none}
+.total b{display:block;font-size:18px}.total small{color:#f3d9d0;font-size:14px}
+.rows{display:grid;gap:10px;position:relative}
+.row{background:color-mix(in srgb,#ffffff 9%,transparent);border:1px solid color-mix(in srgb,#ffffff 16%,transparent);border-radius:16px;padding:12px 16px;display:grid;grid-template-columns:minmax(6.5em,auto) minmax(0,1fr) auto;gap:6px 14px;align-items:center}
+.row .nm{display:flex;align-items:center;gap:8px;font-weight:800}
+.row .dot{width:12px;height:12px;border-radius:50%;flex:none}
+.bar{height:10px;border-radius:99px;background:color-mix(in srgb,#ffffff 18%,transparent);overflow:hidden}
+.bar i{display:block;height:100%;border-radius:99px;transition:width .4s ease}
+.row .ct{font-size:14px;color:#f3d9d0;white-space:nowrap;font-variant-numeric:tabular-nums}
+.row button{grid-column:1/-1;display:flex;align-items:center;gap:10px;min-height:44px;background:none;border:0;padding:2px 0;color:var(--wine-ink);font:600 15px "Nunito Sans",sans-serif;text-align:start;cursor:pointer}
+.row button .bx{width:22px;height:22px;border-radius:6px;border:2px solid #f0a202;flex:none;display:grid;place-items:center}
+.row button:hover .bx{background:color-mix(in srgb,#f0a202 30%,transparent)}
+.row button[disabled]{cursor:default;color:#f3d9d0}
+.row button[disabled] .bx{background:#f0a202}
+.hero .board .sample{font-size:14px;color:#f3d9d0;margin-top:10px;max-width:none}
+.reset{background:none;border:0;color:var(--wine-ink);font:700 13px "Nunito Sans",sans-serif;text-decoration:underline;cursor:pointer;padding:0;min-height:32px}
+@media(max-width:860px){.board{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.hero .top{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band hero" id="top"><div class="wrap">
+  <div class="top">
+    <h1 data-k="h1">Let's build a plan for the whole you.</h1>
+    <div>
+      <p data-k="hp">Avanton Group helps founders, couples and families move forward with a clear strategy and a written plan for faith, fitness, finance, family and fun, including the business God put on your heart.</p>
+      <div class="acts">
+        <a class="btn book" href="#contact"><span data-k="cta">Start a free conversation</span>
+          <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M6 3l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="plain" href="#help" data-k="see">See how Avanton helps</a>
+      </div>
+    </div>
+  </div>
+  <div class="board" id="board">
+    <div>
+      <p class="say"><span data-k="say1">Let's talk.</span><span data-k="say2">Let's strategize.</span><span data-k="say3">Let's plan.</span></p>
+      <div class="total"><svg class="ring" id="ring" viewBox="0 0 110 110" aria-hidden="true"></svg><div><b data-k="tot">Overall progress</b><small id="totTxt"></small></div></div>
+    </div>
+    <div>
+      <div class="rows" id="rows"></div>
+      <p class="sample"><span data-k="smp">Sample strategy. Tap a step to check it off.</span> <button class="reset" id="reset" type="button" data-k="rst">Start over</button></p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.help{background:var(--wine);color:var(--wine-ink)}
+.help .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 48px;align-items:end;margin-bottom:36px}
+.help .head p{color:#f3d9d0}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;grid-auto-flow:dense}
+.svc article{background:color-mix(in srgb,#ffffff 8%,transparent);border:1px solid color-mix(in srgb,#ffffff 18%,transparent);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.svc article p{color:#f3d9d0;font-size:16px}
+.svc ul{margin:4px 0 0;padding-left:18px;font-size:15px;color:#f3d9d0}
+.svc .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center}
+.svc .wide{grid-column:span 2}
+.svc .sub{margin-top:6px;padding:16px;border-radius:14px;background:color-mix(in srgb,#ffffff 10%,transparent)}
+.svc .sub h4{margin:0 0 4px;font-size:17px}
+.svc .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 24px}
+.svc .fine{font-size:14px!important;opacity:.9;border-top:1px solid color-mix(in srgb,#ffffff 18%,transparent);padding-top:10px;margin-top:auto}
+@media(max-width:900px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.help .head{grid-template-columns:minmax(0,1fr)}.svc{grid-template-columns:minmax(0,1fr)}.svc .wide{grid-column:auto}.svc .cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band help" id="help"><div class="wrap">
+  <div class="head">
+    <h2 data-k="hh">The Freedom Journey: five areas, one plan.</h2>
+    <p data-k="hhp">Everything at Avanton is built on the Freedom Journey. Freedom starts with Jesus, then grows through order and discipline in every part of life. Bring whatever you're carrying, and we'll work on it together.</p>
+  </div>
+  <div class="svc" id="svc"></div>
+</div></section>
+
+<style>
+.plan .grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:32px 64px;align-items:start}
+.plan .intro p{color:var(--soft);margin-top:14px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.steps li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.steps .n{width:56px;height:56px;border-radius:50%;background:var(--peach);display:grid;place-items:center}
+.steps h3{font-size:22px;margin-bottom:4px}
+.steps p{color:var(--soft);font-size:16px}
+.pillars{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.pillars span{padding:6px 14px;border-radius:999px;font-weight:700;font-size:15px;color:#2a1a20}
+@media(max-width:800px){.plan .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band plan" id="plan"><div class="wrap grid">
+  <div class="intro">
+    <h2 data-k="ph">Strategy first, then a plan you can check off.</h2>
+    <p data-k="pp1">Avanton comes from <em>avant</em> and <em>avanzar</em>: forward. Every engagement ends with something you can hold: a strategy for each part of life, a written checklist of steps, and progress you can see as you check them off.</p>
+    <p data-k="pp2">It starts with God first and grows through planning, order and discipline. Missed a day? Grace, not guilt. Just pick up today. Some people need help in one area. Some need all five. We start where you are.</p>
+    <div class="pillars" id="pillars"></div>
+  </div>
+  <ol class="steps">
+    <li><div class="n"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M4 6h18v11H11l-5 4v-4H4z" fill="none" stroke="var(--wine)" stroke-width="2.4" stroke-linejoin="round"/></svg></div>
+      <div><h3 data-k="s1">Talk</h3><p data-k="s1p">A free first conversation about where you are, what you're carrying and where you believe you're being called to go.</p></div></li>
+    <li><div class="n"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="9" fill="none" stroke="var(--wine)" stroke-width="2.4"/><circle cx="13" cy="13" r="4" fill="none" stroke="var(--wine)" stroke-width="2.4"/><circle cx="13" cy="13" r="1.2" fill="var(--wine)"/></svg></div>
+      <div><h3 data-k="s4">Strategize</h3><p data-k="s4p">We look at all five areas together and decide what matters most right now, what comes first and what can wait.</p></div></li>
+    <li><div class="n"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect x="5" y="3" width="16" height="20" rx="2" fill="none" stroke="var(--wine)" stroke-width="2.4"/><path d="M9 9h8M9 13h8M9 17h5" stroke="var(--wine)" stroke-width="2.2" stroke-linecap="round"/></svg></div>
+      <div><h3 data-k="s2">Plan</h3><p data-k="s2p">Together we write your Freedom Goals and a checklist of steps to reach them, the way I've built plans for companies for 25 years.</p></div></li>
+    <li><div class="n"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M5 13l5 5 11-11" fill="none" stroke="var(--wine)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div><h3 data-k="s3">Check it off</h3><p data-k="s3p">Follow-up sessions to track your progress, check off what's done, adjust the plan as life happens and celebrate what God is doing.</p></div></li>
+  </ol>
+</div></section>
+
+<style>
+.study{padding-top:0}
+.study .card{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px 32px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,3vw,36px)}
+.study .cal{width:92px;border-radius:16px;overflow:hidden;text-align:center;background:var(--bg);border:1.5px solid var(--line)}
+.study .cal b{display:block;background:var(--wine);color:var(--wine-ink);font-size:14px;padding:4px 0}
+.study .cal span{display:block;font:400 34px/1.3 "DM Serif Display",Georgia,serif;padding:4px 0}
+.study p{color:var(--soft);margin-top:8px}
+@media(max-width:760px){.study .card{grid-template-columns:auto minmax(0,1fr)}.study .card .btn{grid-column:1/-1;justify-self:start}}
+</style>
+<section class="band study" id="study"><div class="wrap">
+  <div class="card">
+    <div class="cal" aria-hidden="true"><b data-k="calm">Sundays</b><span>2027</span></div>
+    <div>
+      <h3 data-k="bh">Sunday Bible study, starting January 2027</h3>
+      <p data-k="bp">A weekly study to walk through the Word together, apply it to real life and pray for one another. Details are coming soon. Join the list and you'll get the first invitation.</p>
+    </div>
+    <a class="btn" href="#contact" id="joinStudy" data-k="bj">Join the list</a>
+  </div>
+</div></section>
+
+<style>
+.about{background:var(--peach)}
+.about .grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:32px 64px;align-items:center}
+.portrait{aspect-ratio:4/5;border-radius:28px;background:var(--peach);box-shadow:0 0 0 8px var(--bg);position:relative;overflow:hidden;max-width:420px;width:100%}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.about p{margin-top:14px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px}
+.facts div{background:var(--bg);border-radius:14px;padding:14px 16px;font-size:15px}
+.facts b{display:block;font-size:16px}
+.note{font-size:13px;color:var(--soft);margin-top:10px}
+@media(max-width:800px){.about .grid{grid-template-columns:minmax(0,1fr)}.portrait{max-width:300px}}
+@media(max-width:420px){.facts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band about" id="about"><div class="wrap grid">
+  <div>
+    <div class="portrait"><img src="susy.jpg" alt="Susy Diego Gordon" width="900" height="1125"></div>
+  </div>
+  <div>
+    <h2 data-k="ah">Hi, I'm Susy Diego Gordon.</h2>
+    <p data-k="ap1">I spent 25 years in corporate America as an IT business analyst, project manager, agile coach and director of strategy and delivery. I helped organizations turn big ideas into plans people could actually follow. Before that, I spent about a decade in broadcasting, running master control for major TV and radio networks.</p>
+    <p data-k="ap2">In 2025 I stepped out to build my own company, Mega Mission Media, and I've been walking with founders and families ever since. I'm a minister, a storyteller and a licensed life insurance agent, and I'm living proof that God transforms people. Avanton Group is where all of it comes together: the strategy, the faith and the heart to see you move forward.</p>
+    <div class="facts">
+      <div><b data-k="f1">25 years</b><span data-k="f1s">corporate strategy and delivery</span></div>
+      <div><b data-k="f2">Founder</b>Mega Mission Media</div>
+      <div><b data-k="f3">Minister</b><span data-k="f3s">and storyteller</span></div>
+      <div><b data-k="f4">Bilingual</b><span data-k="f4s">Hablo español</span></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.contact .grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:32px 64px;align-items:start}
+.contact .lead p{color:var(--soft);margin-top:14px}
+.free{display:inline-block;margin-top:18px;background:var(--peach);color:var(--ink);font-weight:800;padding:6px 14px;border-radius:999px;font-size:15px}
+.mail{display:inline-block;margin-top:18px;font:400 clamp(22px,3vw,30px)/1.2 "DM Serif Display",Georgia,serif;color:var(--wine);text-decoration-color:var(--gold);text-underline-offset:6px;overflow-wrap:anywhere}
+form{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3vw,32px);display:grid;gap:16px}
+label{font-weight:700;font-size:15px;display:grid;gap:6px}
+input,textarea{font:16px "Nunito Sans",sans-serif;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+textarea{min-height:120px;resize:vertical}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{display:inline-flex;align-items:center;gap:8px;font-weight:600;background:var(--bg);border:1.5px solid var(--line);border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer}
+.chips input{width:18px;height:18px;accent-color:var(--wine);padding:0}
+#msg{font-size:15px;color:var(--soft)}#msg b{color:var(--ink)}
+@media(max-width:800px){.contact .grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.row2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contact"><div class="wrap grid">
+  <div class="lead">
+    <h2 data-k="ch">Let's talk about your next step.</h2>
+    <span class="free" data-k="cfree">Your first conversation is free.</span>
+    <p data-k="cp">Tell me a little about where you are and what you'd like help with. I'll reply personally to set up a time to talk. Conversations in English or Spanish.</p>
+    <a class="mail" href="mailto:ask@avantongroup.com">ask@avantongroup.com</a>
+  </div>
+  <form id="f" novalidate>
+    <div class="row2">
+      <label for="nm"><span data-k="lnm">Your name</span><input id="nm" name="name" autocomplete="name" required></label>
+      <label for="em"><span data-k="lem">Email</span><input id="em" name="email" type="email" autocomplete="email" required></label>
+    </div>
+    <fieldset style="border:0;padding:0;margin:0;display:grid;gap:8px">
+      <legend style="font-weight:700;font-size:15px;margin-bottom:8px" data-k="lhelp">What would you like help with?</legend>
+      <div class="chips" id="chips"></div>
+    </fieldset>
+    <label for="tx"><span data-k="ltx">Tell me a little more</span><textarea id="tx" name="message"></textarea></label>
+    <div><button class="btn" type="submit" data-k="send">Send my message</button></div>
+    <p id="msg" role="status" aria-live="polite"></p>
+  </form>
+</div></section>
+
+<style>
+footer{background:var(--wine);color:var(--wine-ink)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 32px;align-items:center}
+footer p{font-size:15px;color:#f3d9d0}
+footer a{color:var(--wine-ink)}
+</style>
+<footer class="band" style="padding-block:36px"><div class="wrap">
+  <div><p style="font:400 26px/1 'DM Serif Display',Georgia,serif;color:#fff4ef">Avanton Group</p><p style="margin-top:6px" data-k="ft">The Freedom Journey: faith, fitness, finance, family and fun. Fort Worth, Texas.</p></div>
+  <p><a href="mailto:ask@avantongroup.com">ask@avantongroup.com</a><br>&copy; <span id="yr">2026</span> Avanton Group<br><span data-k="pw">Powered by</span> <a href="https://megamissionmedia.com">MegaMissionMedia.com</a></p>
+</div></footer>
+
+<script>
+{
+/* Paste your Google Calendar booking page link here when it's ready. Until then, buttons go to the contact form. */
+const BOOKING_URL='';
+
+const P=[
+ {t:'Faith',es:'Fe',c:'#c9476b'},{t:'Fitness',es:'Salud física',c:'#e0743a'},{t:'Finance',es:'Finanzas',c:'#5c9e8c'},{t:'Family',es:'Familia',c:'#8a6bc4'},{t:'Fun',es:'Diversión',c:'#f0a202'}
+];
+const S=[
+ {k:0,i:'M12 3v18M6 9h12',
+  en:{d:'Learn to walk with the Lord day by day: reading and applying the Word, prayer and fasting, and hearing God in this season.',l:['Spiritual counseling','One-on-one mentoring','Bible study, individual or group','Prayer and fasting guidance']},
+  es:{d:'Aprende a caminar con el Señor día a día: leer y aplicar la Palabra, orar y ayunar, y escuchar a Dios en esta temporada.',l:['Consejería espiritual','Mentoría personal','Estudio bíblico, individual o en grupo','Guía para la oración y el ayuno']}},
+ {k:1,i:'M4 12h3M17 12h3M7 8v8M17 8v8M7 12h10',
+  en:{d:'Trust God through your fitness journey. Your body is a temple, and caring for it gives you energy for your family and your calling.',l:['A fitness plan built for your life','Simple daily habits: move, water, sleep','Accountability and encouragement']},
+  es:{d:'Confía en Dios durante tu camino hacia una mejor salud. Tu cuerpo es templo, y cuidarlo te da energía para tu familia y tu llamado.',l:['Un plan de ejercicio hecho para tu vida','Hábitos sencillos: moverte, tomar agua, dormir','Apoyo y rendición de cuentas']}},
+ {k:2,w:1,i:'M12 3v18M16 7h-6a2.5 2.5 0 0 0 0 5h4a2.5 2.5 0 0 1 0 5H8',
+  en:{d:"Money in plain English. Put your money in God's order, then learn the tools that build and protect wealth for your family.",l:['Budgeting and the order of money','Investing and compound growth basics','Understanding life insurance','Annuities, trusts and wills explained','A wealth-building blueprint','Questions to ask before you buy'],
+   sub:{t:'Business startup planning',d:'Dreaming about launching a business? We count the cost first (Luke 14:28), then build your plan, launch roadmap and startup checklist.'},
+   fine:"I'm a licensed life insurance agent and can help with coverage directly. Everything else here is education, not investment, tax or legal advice."},
+  es:{d:'El dinero en palabras sencillas. Pon tus finanzas en el orden de Dios y aprende las herramientas que construyen y protegen el patrimonio de tu familia.',l:['Presupuesto y el orden del dinero','Inversiones e interés compuesto','Cómo funciona el seguro de vida','Anualidades, fideicomisos y testamentos','Un plan para crear riqueza','Preguntas antes de comprar'],
+   sub:{t:'Planificación para iniciar un negocio',d:'¿Sueñas con lanzar un negocio? Primero calculamos el costo (Lucas 14:28) y luego creamos tu plan, tu ruta de lanzamiento y tu lista de pasos.'},
+   fine:'Soy agente de seguros de vida con licencia y puedo ayudarte directamente con tu cobertura. Todo lo demás es educativo y no constituye asesoría de inversión, fiscal ni legal.'}},
+ {k:3,i:'M8 9a2.5 2.5 0 1 0 0-.1M16 9a2.5 2.5 0 1 0 0-.1M3 19c0-3 2.2-5 5-5s5 2 5 5M11 19c0-3 2.2-5 5-5s5 2 5 5',
+  en:{d:'Faith-based counsel for the hard places in family life, so your home can have order and peace.',l:['Family and marriage counsel','One-on-one counseling','Parenting and blended family support','Support through addiction and recovery'],
+   fine:"This is pastoral, faith-based counsel. I'm not a licensed therapist, and when you need clinical or medical care, I'll help you connect with licensed professionals."},
+  es:{d:'Consejería basada en la fe para los momentos difíciles de la vida familiar, para que tu hogar tenga orden y paz.',l:['Consejería familiar y matrimonial','Consejería personal','Apoyo en la crianza y familias reconstituidas','Acompañamiento en adicciones y recuperación'],
+   fine:'Es consejería pastoral basada en la fe. No soy terapeuta con licencia, y cuando necesites atención clínica o médica, te ayudaré a conectar con profesionales con licencia.'}},
+ {k:4,i:'M12 4l2.4 5 5.6.8-4 3.9 1 5.5-5-2.7-5 2.7 1-5.5-4-3.9 5.6-.8z',
+  en:{d:'Freedom includes joy. We plan rest and fun on purpose, because a family that plays together stays together.',l:['Date nights and family adventures','Rest and Sabbath rhythms','Making memories that last']},
+  es:{d:'La libertad incluye la alegría. Planeamos el descanso y la diversión a propósito, porque la familia que se divierte unida permanece unida.',l:['Citas en pareja y aventuras en familia','Descanso y ritmos de Sabbat','Recuerdos que duran']}}
+];
+const OPTS={en:['Faith','Fitness','Finance','Starting a business','Family','Fun','Sunday Bible study','Not sure yet'],es:['Fe','Salud física','Finanzas','Iniciar un negocio','Familia','Diversión','Estudio bíblico dominical','Todavía no sé']};
+const ES={n1:'El Camino a la Libertad',n2:'Cómo funciona',n3:'Estudio bíblico',n4:'Sobre Susy',n5:'Contacto',
+ h1:'Creemos un plan para toda tu vida.',
+ hp:'Avanton Group ayuda a emprendedores, parejas y familias a avanzar con una estrategia clara y un plan por escrito para la fe, la salud, las finanzas, la familia y la diversión, incluido el negocio que Dios puso en tu corazón.',
+ cta:'Empieza una conversación gratis',see:'Mira cómo ayuda Avanton',
+ hh:'El Camino a la Libertad: cinco áreas, un plan.',
+ hhp:'Todo en Avanton se basa en el Camino a la Libertad. La libertad comienza con Jesús y crece con orden y disciplina en cada área de la vida. Trae lo que estés cargando y lo trabajamos juntos.',
+ ph:'Primero la estrategia, luego un plan que puedes ir marcando.',
+ pp1:'Avanton viene de <em>avant</em> y <em>avanzar</em>: hacia adelante. Cada proceso termina con algo que puedes tener en tus manos: una estrategia para cada área de tu vida, una lista de pasos por escrito y un progreso que puedes ver mientras los vas marcando.',
+ pp2:'Empieza poniendo a Dios primero y crece con planificación, orden y disciplina. ¿Fallaste un día? Gracia, no culpa. Solo retoma hoy. Algunas personas necesitan ayuda en un área; otras, en las cinco. Empezamos donde estás.',
+ s1:'Hablar',s1p:'Una primera conversación gratis sobre dónde estás, qué estás cargando y hacia dónde crees que Dios te llama.',
+ s4:'Hacer estrategia',s4p:'Revisamos juntos las cinco áreas y decidimos qué importa más ahora, qué va primero y qué puede esperar.',s2:'Planear',s2p:'Juntos escribimos tus Metas de Libertad y una lista de pasos para alcanzarlas, como he creado planes para empresas durante 25 años.',
+ s3:'Marcarlo como hecho',s3p:'Sesiones de seguimiento para medir tu progreso, marcar lo que ya hiciste, ajustar el plan cuando la vida cambie y celebrar lo que Dios está haciendo.',
+ calm:'Domingos',bh:'Estudio bíblico dominical, a partir de enero de 2027',
+ bp:'Un estudio semanal para recorrer la Palabra juntos, aplicarla a la vida diaria y orar unos por otros. Pronto daremos los detalles. Únete a la lista y recibirás la primera invitación.',bj:'Únete a la lista',
+ah:'Hola, soy Susy Diego Gordon.',
+ ap1:'Trabajé 25 años en el mundo corporativo como analista de negocios en TI, gerente de proyectos, coach ágil y directora de estrategia y ejecución. Ayudé a organizaciones a convertir grandes ideas en planes que la gente realmente podía seguir. Antes de eso, trabajé cerca de diez años en la radio y la televisión, operando el control maestro para grandes cadenas.',
+ ap2:'En 2025 di el paso de construir mi propia empresa, Mega Mission Media, y desde entonces acompaño a emprendedores y familias. Soy ministra, narradora de historias y agente de seguros de vida con licencia, y soy prueba viva de que Dios transforma vidas. Avanton Group es donde todo se une: la estrategia, la fe y el corazón para verte avanzar.',
+ f1:'25 años',f1s:'de estrategia y ejecución corporativa',f2:'Fundadora',f3:'Ministra',f3s:'y narradora de historias',f4:'Bilingüe',f4s:'I speak English',
+ ch:'Hablemos de tu próximo paso.',cfree:'Tu primera conversación es gratis.',
+ cp:'Cuéntame un poco dónde estás y en qué te gustaría recibir ayuda. Te responderé personalmente para acordar un momento para hablar. Conversaciones en inglés o español.',
+ lnm:'Tu nombre',lem:'Correo electrónico',lhelp:'¿En qué te gustaría recibir ayuda?',ltx:'Cuéntame un poco más',send:'Enviar mi mensaje',
+ pw:'Desarrollado por',say1:'Hablemos.',say2:'Hagamos estrategia.',say3:'Planeemos.',tot:'Progreso general',smp:'Estrategia de ejemplo. Toca un paso para marcarlo.',rst:'Empezar de nuevo',
+ ft:'El Camino a la Libertad: fe, salud, finanzas, familia y diversión. Fort Worth, Texas.'};
+const UI={en:{ph:'Where are you now, and where do you want to be?',err:'Please add your name and a valid email so I can reply.',ok1:'Your email app should open with your message ready to send. If it doesn’t, email ',ok2:' directly.',btn:'Español',bl:'es',scene:'A road moving forward through five stops, Faith, Fitness, Finance, Family and Fun, ending at Freedom',start:'Where you are',end:'Freedom',subj:'New conversation: ',none:'Not sure yet',lbl:['Name','Email','Interested in']},
+ es:{ph:'¿Dónde estás ahora y dónde quieres estar?',err:'Por favor escribe tu nombre y un correo válido para poder responderte.',ok1:'Tu aplicación de correo debería abrirse con tu mensaje listo para enviar. Si no se abre, escribe directamente a ',ok2:'.',btn:'English',bl:'en',scene:'Un camino que avanza por cinco paradas, Fe, Salud física, Finanzas, Familia y Diversión, y termina en Libertad',start:'Donde estás',end:'Libertad',subj:'Nueva conversación: ',none:'Todavía no sé',lbl:['Nombre','Correo','Interés']}};
+
+const EN={};
+document.querySelectorAll('[data-k]').forEach(el=>{EN[el.dataset.k]=el.innerHTML});
+let lang='en';
+try{if(localStorage.getItem('avanton-lang')==='es')lang='es'}catch(e){}
+
+const STEPS=[
+ {en:['Set a daily time with God','Read Proverbs 1 to 7','Join the Sunday Bible study','Pray and fast one day'],es:['Aparta un tiempo diario con Dios','Lee Proverbios 1 al 7','Únete al estudio bíblico dominical','Ora y ayuna un día']},
+ {en:['Pick your gym or walking route','Move 3 days this week','Drink water before lunch every day','Sleep 7 hours, 5 nights in a row'],es:['Elige tu gimnasio o ruta para caminar','Muévete 3 días esta semana','Toma agua antes del almuerzo cada día','Duerme 7 horas, 5 noches seguidas']},
+ {en:['Write a monthly budget','Start an emergency fund','Review your life insurance','Draft your one-page business plan'],es:['Escribe un presupuesto mensual','Empieza un fondo de emergencia','Revisa tu seguro de vida','Escribe tu plan de negocio de una página']},
+ {en:['Set a weekly family day','Phones down at dinner','Have the conversation you’ve been putting off','Hold a family planning night'],es:['Aparta un día familiar cada semana','Sin teléfonos en la cena','Ten la conversación que has estado posponiendo','Hagan una noche de planificación familiar']},
+ {en:['Plan a date night','Pick a family adventure','Take a real day of rest','Write down a favorite memory'],es:['Planea una cita en pareja','Elige una aventura familiar','Toma un verdadero día de descanso','Escribe un recuerdo favorito']}
+];
+const START=[2,1,2,1,0];
+let done=START.slice();
+function drawBoard(){
+  const all=STEPS.length*4,sum=done.reduce((a,b)=>a+b,0),pct=Math.round(sum/all*100),r=46,C=2*Math.PI*r;
+  document.getElementById('ring').innerHTML=`<circle cx="55" cy="55" r="${r}" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="12"/><circle cx="55" cy="55" r="${r}" fill="none" stroke="#f0a202" stroke-width="12" stroke-linecap="round" stroke-dasharray="${C*pct/100} ${C}" transform="rotate(-90 55 55)" style="transition:stroke-dasharray .4s ease"/><text x="55" y="64" text-anchor="middle" font-family="DM Serif Display,Georgia,serif" font-size="28" fill="#fff4ef">${pct}%</text>`;
+  document.getElementById('totTxt').textContent=lang==='es'?`${sum} de ${all} pasos completados`:`${sum} of ${all} steps done`;
+  document.getElementById('rows').innerHTML=P.map((p,k)=>{const n=done[k],fin=n>=4,next=fin?(lang==='es'?'¡Área completa!':'Area complete!'):STEPS[k][lang][n];
+    return `<div class="row"><span class="nm"><span class="dot" style="background:${p.c}"></span>${lang==='es'?p.es:p.t}</span><span class="bar"><i style="width:${n*25}%;background:${p.c}"></i></span><span class="ct">${n}/4</span><button type="button" data-a="${k}"${fin?' disabled':''} aria-label="${(lang==='es'?'Marcar como hecho: ':'Check off: ')+next}"><span class="bx">${fin?'<svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7l3 3 7-7" fill="none" stroke="#2a1a20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>':''}</span>${next}</button></div>`}).join('');
+}
+document.getElementById('rows').addEventListener('click',e=>{const bt=e.target.closest('button[data-a]');if(!bt)return;const k=+bt.dataset.a;if(done[k]<4){done[k]++;drawBoard()}});
+document.getElementById('reset').addEventListener('click',()=>{done=START.slice();drawBoard()});
+function render(){
+  const u=UI[lang];
+  document.documentElement.lang=lang;
+  document.querySelectorAll('[data-k]').forEach(el=>{const k=el.dataset.k;el.innerHTML=lang==='es'&&ES[k]!=null?ES[k]:EN[k]});
+  document.getElementById('svc').innerHTML=S.map(s=>{const t=s[lang],p=P[s.k];return `<article${s.w?' class="wide"':''}><div class="ic" style="background:${p.c}"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="${s.i}" fill="none" stroke="#2a1a20" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>${lang==='es'?p.es:p.t}</h3><p>${t.d}</p><ul${s.w?' class="cols"':''}>${t.l.map(x=>`<li>${x}</li>`).join('')}</ul>${t.sub?`<div class="sub"><h4>${t.sub.t}</h4><p>${t.sub.d}</p></div>`:''}${t.fine?`<p class="fine">${t.fine}</p>`:''}</article>`}).join('');
+  document.getElementById('pillars').innerHTML=P.map(p=>`<span style="background:${p.c}">${lang==='es'?p.es:p.t}</span>`).join('');
+  const was=[...document.querySelectorAll('.chips input')].map(x=>x.checked);
+  document.getElementById('chips').innerHTML=OPTS[lang].map((o,k)=>`<label for="c${k}"><input type="checkbox" id="c${k}" value="${o}"${was[k]?' checked':''}>${o}</label>`).join('');
+  document.getElementById('tx').placeholder=u.ph;
+  const lb=document.getElementById('lang');lb.textContent=u.btn;lb.lang=u.bl;
+  document.getElementById('msg').textContent='';
+  drawBoard();
+}
+document.getElementById('lang').addEventListener('click',()=>{lang=lang==='en'?'es':'en';try{localStorage.setItem('avanton-lang',lang)}catch(e){}render()});
+render();
+
+if(BOOKING_URL){document.querySelectorAll('.book').forEach(a=>{a.href=BOOKING_URL;a.target='_blank';a.rel='noopener'})}
+document.getElementById('joinStudy').addEventListener('click',()=>{const c=document.getElementById('c6');if(c)c.checked=true});
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+const f=document.getElementById('f'),msg=document.getElementById('msg');
+f.addEventListener('submit',ev=>{
+  ev.preventDefault();
+  const u=UI[lang];
+  const nm=document.getElementById('nm').value.trim(),em=document.getElementById('em').value.trim(),tx=document.getElementById('tx').value.trim();
+  const picks=[...f.querySelectorAll('.chips input:checked')].map(x=>x.value);
+  if(!nm||!/^\S+@\S+\.\S+$/.test(em)){msg.textContent=u.err;return}
+  const body=`${u.lbl[0]}: ${nm}\n${u.lbl[1]}: ${em}\n${u.lbl[2]}: ${picks.join(', ')||u.none}\n\n${tx}`;
+  const href='mailto:ask@avantongroup.com?subject='+encodeURIComponent(u.subj+nm)+'&body='+encodeURIComponent(body);
+  msg.textContent='';const bb=document.createElement('b');bb.textContent='ask@avantongroup.com';
+  msg.append(document.createTextNode(u.ok1),bb,document.createTextNode(u.ok2));
+  try{window.location.href=href}catch(err){}
+});
+}
+</script>
+</body>
+</html>
